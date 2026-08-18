@@ -1,0 +1,17 @@
+# requirements.txt - Danh sách thư viện cần cài đặt cho BTTH1
+# Cài đặt bằng lệnh: py -m pip install -r requirements.txt
+
+# Web Framework
+fastapi
+
+# ASGI Server để chạy FastAPI
+uvicorn
+
+# Thư viện băm mật khẩu bcrypt
+bcrypt
+
+# Thư viện xử lý JWT (JSON Web Token)
+python-jose
+
+# Đọc biến môi trường từ file .env
+python-dotenv
